@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T17:22:31+03:00",
+  "updatedAt": "2026-11-30T17:22:39+03:00",
   "platforms": [
     {
       "id": "instagram",
@@ -160,6 +160,7 @@
       "platform": "youtube",
       "type": "short",
       "title": "Запаслись",
+      "thumbnail": "thumbs/yt-m003.jpg",
       "publishedAt": "2026-11-30",
       "stats": {
         "views": 2300
