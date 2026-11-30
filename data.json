@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T17:13:14+03:00",
+  "updatedAt": "2026-11-30T17:18:57+03:00",
   "platforms": [
     {
       "id": "instagram",
@@ -24,10 +24,186 @@
   ],
   "items": [
     {
+      "id": "yt-m006",
+      "platform": "youtube",
+      "type": "short",
+      "title": "Short из скрина 30.11",
+      "publishedAt": "2026-11-30",
+      "stats": {
+        "views": 3600
+      },
+      "viewsHistory": [
+        {
+          "date": "2026-11-23",
+          "views": 0
+        },
+        {
+          "date": "2026-11-24",
+          "views": 0
+        },
+        {
+          "date": "2026-11-25",
+          "views": 0
+        },
+        {
+          "date": "2026-11-26",
+          "views": 0
+        },
+        {
+          "date": "2026-11-27",
+          "views": 0
+        },
+        {
+          "date": "2026-11-28",
+          "views": 0
+        },
+        {
+          "date": "2026-11-29",
+          "views": 0
+        },
+        {
+          "date": "2026-11-30",
+          "views": 3600
+        }
+      ]
+    },
+    {
+      "id": "yt-m005",
+      "platform": "youtube",
+      "type": "short",
+      "title": "Что я купила в Китае в ноябре?",
+      "publishedAt": "2026-11-30",
+      "stats": {
+        "views": 1200
+      },
+      "viewsHistory": [
+        {
+          "date": "2026-11-23",
+          "views": 0
+        },
+        {
+          "date": "2026-11-24",
+          "views": 0
+        },
+        {
+          "date": "2026-11-25",
+          "views": 0
+        },
+        {
+          "date": "2026-11-26",
+          "views": 0
+        },
+        {
+          "date": "2026-11-27",
+          "views": 0
+        },
+        {
+          "date": "2026-11-28",
+          "views": 0
+        },
+        {
+          "date": "2026-11-29",
+          "views": 0
+        },
+        {
+          "date": "2026-11-30",
+          "views": 1200
+        }
+      ]
+    },
+    {
+      "id": "yt-m004",
+      "platform": "youtube",
+      "type": "short",
+      "title": "Пылесос?",
+      "publishedAt": "2026-11-30",
+      "stats": {
+        "views": 11000
+      },
+      "viewsHistory": [
+        {
+          "date": "2026-11-23",
+          "views": 0
+        },
+        {
+          "date": "2026-11-24",
+          "views": 0
+        },
+        {
+          "date": "2026-11-25",
+          "views": 0
+        },
+        {
+          "date": "2026-11-26",
+          "views": 0
+        },
+        {
+          "date": "2026-11-27",
+          "views": 0
+        },
+        {
+          "date": "2026-11-28",
+          "views": 0
+        },
+        {
+          "date": "2026-11-29",
+          "views": 0
+        },
+        {
+          "date": "2026-11-30",
+          "views": 11000
+        }
+      ]
+    },
+    {
+      "id": "yt-m003",
+      "platform": "youtube",
+      "type": "short",
+      "title": "Запаслись",
+      "publishedAt": "2026-11-30",
+      "stats": {
+        "views": 2300
+      },
+      "viewsHistory": [
+        {
+          "date": "2026-11-23",
+          "views": 0
+        },
+        {
+          "date": "2026-11-24",
+          "views": 0
+        },
+        {
+          "date": "2026-11-25",
+          "views": 0
+        },
+        {
+          "date": "2026-11-26",
+          "views": 0
+        },
+        {
+          "date": "2026-11-27",
+          "views": 0
+        },
+        {
+          "date": "2026-11-28",
+          "views": 0
+        },
+        {
+          "date": "2026-11-29",
+          "views": 0
+        },
+        {
+          "date": "2026-11-30",
+          "views": 2300
+        }
+      ]
+    },
+    {
       "id": "yt-m002",
       "platform": "youtube",
       "type": "short",
-      "title": "Образ на НГ мамы двойни",
+      "title": "Надувной свет: честный тест",
       "publishedAt": "2026-11-30",
       "stats": {
         "views": 1100
@@ -108,6 +284,182 @@
         {
           "date": "2026-11-30",
           "views": 575
+        }
+      ]
+    },
+    {
+      "id": "vk-m006",
+      "platform": "vk",
+      "type": "clip",
+      "title": "Больницы в моём детстве",
+      "publishedAt": "2026-11-30",
+      "stats": {
+        "views": 252
+      },
+      "viewsHistory": [
+        {
+          "date": "2026-11-23",
+          "views": 0
+        },
+        {
+          "date": "2026-11-24",
+          "views": 0
+        },
+        {
+          "date": "2026-11-25",
+          "views": 0
+        },
+        {
+          "date": "2026-11-26",
+          "views": 0
+        },
+        {
+          "date": "2026-11-27",
+          "views": 0
+        },
+        {
+          "date": "2026-11-28",
+          "views": 0
+        },
+        {
+          "date": "2026-11-29",
+          "views": 0
+        },
+        {
+          "date": "2026-11-30",
+          "views": 252
+        }
+      ]
+    },
+    {
+      "id": "vk-m005",
+      "platform": "vk",
+      "type": "clip",
+      "title": "Моя двойня сама распаковала посылку из Китая",
+      "publishedAt": "2026-11-30",
+      "stats": {
+        "views": 79
+      },
+      "viewsHistory": [
+        {
+          "date": "2026-11-23",
+          "views": 0
+        },
+        {
+          "date": "2026-11-24",
+          "views": 0
+        },
+        {
+          "date": "2026-11-25",
+          "views": 0
+        },
+        {
+          "date": "2026-11-26",
+          "views": 0
+        },
+        {
+          "date": "2026-11-27",
+          "views": 0
+        },
+        {
+          "date": "2026-11-28",
+          "views": 0
+        },
+        {
+          "date": "2026-11-29",
+          "views": 0
+        },
+        {
+          "date": "2026-11-30",
+          "views": 79
+        }
+      ]
+    },
+    {
+      "id": "vk-m004",
+      "platform": "vk",
+      "type": "clip",
+      "title": "Что я купила в Китае в ноябре?",
+      "publishedAt": "2026-11-30",
+      "stats": {
+        "views": 72
+      },
+      "viewsHistory": [
+        {
+          "date": "2026-11-23",
+          "views": 0
+        },
+        {
+          "date": "2026-11-24",
+          "views": 0
+        },
+        {
+          "date": "2026-11-25",
+          "views": 0
+        },
+        {
+          "date": "2026-11-26",
+          "views": 0
+        },
+        {
+          "date": "2026-11-27",
+          "views": 0
+        },
+        {
+          "date": "2026-11-28",
+          "views": 0
+        },
+        {
+          "date": "2026-11-29",
+          "views": 0
+        },
+        {
+          "date": "2026-11-30",
+          "views": 72
+        }
+      ]
+    },
+    {
+      "id": "vk-m003",
+      "platform": "vk",
+      "type": "clip",
+      "title": "Мои дети боятся пылесоса",
+      "publishedAt": "2026-11-30",
+      "stats": {
+        "views": 43
+      },
+      "viewsHistory": [
+        {
+          "date": "2026-11-23",
+          "views": 0
+        },
+        {
+          "date": "2026-11-24",
+          "views": 0
+        },
+        {
+          "date": "2026-11-25",
+          "views": 0
+        },
+        {
+          "date": "2026-11-26",
+          "views": 0
+        },
+        {
+          "date": "2026-11-27",
+          "views": 0
+        },
+        {
+          "date": "2026-11-28",
+          "views": 0
+        },
+        {
+          "date": "2026-11-29",
+          "views": 0
+        },
+        {
+          "date": "2026-11-30",
+          "views": 43
         }
       ]
     },
@@ -200,6 +552,182 @@
       ]
     },
     {
+      "id": "tt-006",
+      "platform": "tiktok",
+      "type": "video",
+      "title": "Моя двойня сама распаковала посылку из Китая",
+      "publishedAt": "2026-11-30",
+      "stats": {
+        "views": 503
+      },
+      "viewsHistory": [
+        {
+          "date": "2026-11-23",
+          "views": 0
+        },
+        {
+          "date": "2026-11-24",
+          "views": 0
+        },
+        {
+          "date": "2026-11-25",
+          "views": 0
+        },
+        {
+          "date": "2026-11-26",
+          "views": 0
+        },
+        {
+          "date": "2026-11-27",
+          "views": 0
+        },
+        {
+          "date": "2026-11-28",
+          "views": 0
+        },
+        {
+          "date": "2026-11-29",
+          "views": 0
+        },
+        {
+          "date": "2026-11-30",
+          "views": 503
+        }
+      ]
+    },
+    {
+      "id": "tt-005",
+      "platform": "tiktok",
+      "type": "video",
+      "title": "Что я купила в Китае в ноябре?",
+      "publishedAt": "2026-11-30",
+      "stats": {
+        "views": 201
+      },
+      "viewsHistory": [
+        {
+          "date": "2026-11-23",
+          "views": 0
+        },
+        {
+          "date": "2026-11-24",
+          "views": 0
+        },
+        {
+          "date": "2026-11-25",
+          "views": 0
+        },
+        {
+          "date": "2026-11-26",
+          "views": 0
+        },
+        {
+          "date": "2026-11-27",
+          "views": 0
+        },
+        {
+          "date": "2026-11-28",
+          "views": 0
+        },
+        {
+          "date": "2026-11-29",
+          "views": 0
+        },
+        {
+          "date": "2026-11-30",
+          "views": 201
+        }
+      ]
+    },
+    {
+      "id": "tt-004",
+      "platform": "tiktok",
+      "type": "video",
+      "title": "Мои дети боятся пылесоса",
+      "publishedAt": "2026-11-30",
+      "stats": {
+        "views": 192
+      },
+      "viewsHistory": [
+        {
+          "date": "2026-11-23",
+          "views": 0
+        },
+        {
+          "date": "2026-11-24",
+          "views": 0
+        },
+        {
+          "date": "2026-11-25",
+          "views": 0
+        },
+        {
+          "date": "2026-11-26",
+          "views": 0
+        },
+        {
+          "date": "2026-11-27",
+          "views": 0
+        },
+        {
+          "date": "2026-11-28",
+          "views": 0
+        },
+        {
+          "date": "2026-11-29",
+          "views": 0
+        },
+        {
+          "date": "2026-11-30",
+          "views": 192
+        }
+      ]
+    },
+    {
+      "id": "tt-003",
+      "platform": "tiktok",
+      "type": "video",
+      "title": "Папа сдурел и купил это!",
+      "publishedAt": "2026-11-30",
+      "stats": {
+        "views": 2726
+      },
+      "viewsHistory": [
+        {
+          "date": "2026-11-23",
+          "views": 0
+        },
+        {
+          "date": "2026-11-24",
+          "views": 0
+        },
+        {
+          "date": "2026-11-25",
+          "views": 0
+        },
+        {
+          "date": "2026-11-26",
+          "views": 0
+        },
+        {
+          "date": "2026-11-27",
+          "views": 0
+        },
+        {
+          "date": "2026-11-28",
+          "views": 0
+        },
+        {
+          "date": "2026-11-29",
+          "views": 0
+        },
+        {
+          "date": "2026-11-30",
+          "views": 2726
+        }
+      ]
+    },
+    {
       "id": "tt-002",
       "platform": "tiktok",
       "type": "video",
@@ -288,10 +816,142 @@
       ]
     },
     {
-      "id": "ig-004",
+      "id": "ig-007",
+      "platform": "instagram",
+      "type": "reel",
+      "title": "Мои дети боятся пылесоса",
+      "publishedAt": "2026-11-30",
+      "stats": {
+        "views": 1428
+      },
+      "viewsHistory": [
+        {
+          "date": "2026-11-23",
+          "views": 0
+        },
+        {
+          "date": "2026-11-24",
+          "views": 0
+        },
+        {
+          "date": "2026-11-25",
+          "views": 0
+        },
+        {
+          "date": "2026-11-26",
+          "views": 0
+        },
+        {
+          "date": "2026-11-27",
+          "views": 0
+        },
+        {
+          "date": "2026-11-28",
+          "views": 0
+        },
+        {
+          "date": "2026-11-29",
+          "views": 0
+        },
+        {
+          "date": "2026-11-30",
+          "views": 1428
+        }
+      ]
+    },
+    {
+      "id": "ig-006",
+      "platform": "instagram",
+      "type": "reel",
+      "title": "Папа сдурел и купил это!",
+      "publishedAt": "2026-11-30",
+      "stats": {
+        "views": 3150
+      },
+      "viewsHistory": [
+        {
+          "date": "2026-11-23",
+          "views": 0
+        },
+        {
+          "date": "2026-11-24",
+          "views": 0
+        },
+        {
+          "date": "2026-11-25",
+          "views": 0
+        },
+        {
+          "date": "2026-11-26",
+          "views": 0
+        },
+        {
+          "date": "2026-11-27",
+          "views": 0
+        },
+        {
+          "date": "2026-11-28",
+          "views": 0
+        },
+        {
+          "date": "2026-11-29",
+          "views": 0
+        },
+        {
+          "date": "2026-11-30",
+          "views": 3150
+        }
+      ]
+    },
+    {
+      "id": "ig-005",
       "platform": "instagram",
       "type": "reel",
       "title": "Образ на НГ мамы двойни",
+      "publishedAt": "2026-11-30",
+      "stats": {
+        "views": 871
+      },
+      "viewsHistory": [
+        {
+          "date": "2026-11-23",
+          "views": 0
+        },
+        {
+          "date": "2026-11-24",
+          "views": 0
+        },
+        {
+          "date": "2026-11-25",
+          "views": 0
+        },
+        {
+          "date": "2026-11-26",
+          "views": 0
+        },
+        {
+          "date": "2026-11-27",
+          "views": 0
+        },
+        {
+          "date": "2026-11-28",
+          "views": 0
+        },
+        {
+          "date": "2026-11-29",
+          "views": 0
+        },
+        {
+          "date": "2026-11-30",
+          "views": 871
+        }
+      ]
+    },
+    {
+      "id": "ig-004",
+      "platform": "instagram",
+      "type": "reel",
+      "title": "Надувной свет: честный тест",
       "publishedAt": "2026-11-30",
       "stats": {
         "views": 2146
@@ -382,29 +1042,9 @@
       "title": "Моя двойня сама распаковала посылку из Китая",
       "publishedAt": "2026-11-25",
       "stats": {
-        "views": 1691
+        "views": 2122
       },
       "viewsHistory": [
-        {
-          "date": "2026-11-18",
-          "views": 0
-        },
-        {
-          "date": "2026-11-19",
-          "views": 0
-        },
-        {
-          "date": "2026-11-20",
-          "views": 0
-        },
-        {
-          "date": "2026-11-21",
-          "views": 0
-        },
-        {
-          "date": "2026-11-22",
-          "views": 0
-        },
         {
           "date": "2026-11-23",
           "views": 0
@@ -416,6 +1056,30 @@
         {
           "date": "2026-11-25",
           "views": 1691
+        },
+        {
+          "date": "2026-11-26",
+          "views": 1777,
+          "est": true
+        },
+        {
+          "date": "2026-11-27",
+          "views": 1863,
+          "est": true
+        },
+        {
+          "date": "2026-11-28",
+          "views": 1950,
+          "est": true
+        },
+        {
+          "date": "2026-11-29",
+          "views": 2036,
+          "est": true
+        },
+        {
+          "date": "2026-11-30",
+          "views": 2122
         }
       ]
     },
@@ -426,29 +1090,9 @@
       "title": "Что я купила в Китае в ноябре?",
       "publishedAt": "2026-11-25",
       "stats": {
-        "views": 767
+        "views": 1226
       },
       "viewsHistory": [
-        {
-          "date": "2026-11-18",
-          "views": 0
-        },
-        {
-          "date": "2026-11-19",
-          "views": 0
-        },
-        {
-          "date": "2026-11-20",
-          "views": 0
-        },
-        {
-          "date": "2026-11-21",
-          "views": 0
-        },
-        {
-          "date": "2026-11-22",
-          "views": 0
-        },
         {
           "date": "2026-11-23",
           "views": 0
@@ -460,6 +1104,30 @@
         {
           "date": "2026-11-25",
           "views": 767
+        },
+        {
+          "date": "2026-11-26",
+          "views": 859,
+          "est": true
+        },
+        {
+          "date": "2026-11-27",
+          "views": 951,
+          "est": true
+        },
+        {
+          "date": "2026-11-28",
+          "views": 1042,
+          "est": true
+        },
+        {
+          "date": "2026-11-29",
+          "views": 1134,
+          "est": true
+        },
+        {
+          "date": "2026-11-30",
+          "views": 1226
         }
       ]
     },
