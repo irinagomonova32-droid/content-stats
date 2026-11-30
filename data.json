@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T17:24:20+03:00",
+  "updatedAt": "2026-11-30T17:24:28+03:00",
   "platforms": [
     {
       "id": "instagram",
@@ -430,6 +430,7 @@
       "platform": "vk",
       "type": "clip",
       "title": "Мои дети боятся пылесоса",
+      "thumbnail": "thumbs/vk-m003.jpg",
       "publishedAt": "2026-11-30",
       "stats": {
         "views": 43
