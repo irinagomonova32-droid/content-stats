@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T17:22:07+03:00",
+  "updatedAt": "2026-11-30T17:22:15+03:00",
   "platforms": [
     {
       "id": "instagram",
@@ -1093,6 +1093,7 @@
       "platform": "instagram",
       "type": "reel",
       "title": "Что я купила в Китае в ноябре?",
+      "thumbnail": "thumbs/ig-001.jpg",
       "publishedAt": "2026-11-25",
       "stats": {
         "views": 1226
