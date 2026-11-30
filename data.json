@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T17:24:28+03:00",
+  "updatedAt": "2026-11-30T17:24:36+03:00",
   "platforms": [
     {
       "id": "instagram",
@@ -386,6 +386,7 @@
       "platform": "vk",
       "type": "clip",
       "title": "Что я купила в Китае в ноябре?",
+      "thumbnail": "thumbs/vk-m004.jpg",
       "publishedAt": "2026-11-30",
       "stats": {
         "views": 72
