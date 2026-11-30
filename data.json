@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-25T13:39:46+03:00",
+  "updatedAt": "2026-11-30T17:13:14+03:00",
   "platforms": [
     {
       "id": "instagram",
@@ -23,6 +23,358 @@
     }
   ],
   "items": [
+    {
+      "id": "yt-m002",
+      "platform": "youtube",
+      "type": "short",
+      "title": "Образ на НГ мамы двойни",
+      "publishedAt": "2026-11-30",
+      "stats": {
+        "views": 1100
+      },
+      "viewsHistory": [
+        {
+          "date": "2026-11-23",
+          "views": 0
+        },
+        {
+          "date": "2026-11-24",
+          "views": 0
+        },
+        {
+          "date": "2026-11-25",
+          "views": 0
+        },
+        {
+          "date": "2026-11-26",
+          "views": 0
+        },
+        {
+          "date": "2026-11-27",
+          "views": 0
+        },
+        {
+          "date": "2026-11-28",
+          "views": 0
+        },
+        {
+          "date": "2026-11-29",
+          "views": 0
+        },
+        {
+          "date": "2026-11-30",
+          "views": 1100
+        }
+      ]
+    },
+    {
+      "id": "yt-m001",
+      "platform": "youtube",
+      "type": "short",
+      "title": "Сюрприз от моей ОПГ на День матери",
+      "publishedAt": "2026-11-30",
+      "stats": {
+        "views": 575
+      },
+      "viewsHistory": [
+        {
+          "date": "2026-11-23",
+          "views": 0
+        },
+        {
+          "date": "2026-11-24",
+          "views": 0
+        },
+        {
+          "date": "2026-11-25",
+          "views": 0
+        },
+        {
+          "date": "2026-11-26",
+          "views": 0
+        },
+        {
+          "date": "2026-11-27",
+          "views": 0
+        },
+        {
+          "date": "2026-11-28",
+          "views": 0
+        },
+        {
+          "date": "2026-11-29",
+          "views": 0
+        },
+        {
+          "date": "2026-11-30",
+          "views": 575
+        }
+      ]
+    },
+    {
+      "id": "vk-m002",
+      "platform": "vk",
+      "type": "clip",
+      "title": "Образ на НГ мамы двойни",
+      "publishedAt": "2026-11-30",
+      "stats": {
+        "views": 8
+      },
+      "viewsHistory": [
+        {
+          "date": "2026-11-23",
+          "views": 0
+        },
+        {
+          "date": "2026-11-24",
+          "views": 0
+        },
+        {
+          "date": "2026-11-25",
+          "views": 0
+        },
+        {
+          "date": "2026-11-26",
+          "views": 0
+        },
+        {
+          "date": "2026-11-27",
+          "views": 0
+        },
+        {
+          "date": "2026-11-28",
+          "views": 0
+        },
+        {
+          "date": "2026-11-29",
+          "views": 0
+        },
+        {
+          "date": "2026-11-30",
+          "views": 8
+        }
+      ]
+    },
+    {
+      "id": "vk-m001",
+      "platform": "vk",
+      "type": "clip",
+      "title": "Сюрприз от моей ОПГ на День матери",
+      "publishedAt": "2026-11-30",
+      "stats": {
+        "views": 1
+      },
+      "viewsHistory": [
+        {
+          "date": "2026-11-23",
+          "views": 0
+        },
+        {
+          "date": "2026-11-24",
+          "views": 0
+        },
+        {
+          "date": "2026-11-25",
+          "views": 0
+        },
+        {
+          "date": "2026-11-26",
+          "views": 0
+        },
+        {
+          "date": "2026-11-27",
+          "views": 0
+        },
+        {
+          "date": "2026-11-28",
+          "views": 0
+        },
+        {
+          "date": "2026-11-29",
+          "views": 0
+        },
+        {
+          "date": "2026-11-30",
+          "views": 1
+        }
+      ]
+    },
+    {
+      "id": "tt-002",
+      "platform": "tiktok",
+      "type": "video",
+      "title": "Образ на НГ мамы двойни",
+      "publishedAt": "2026-11-30",
+      "stats": {
+        "views": 293
+      },
+      "viewsHistory": [
+        {
+          "date": "2026-11-23",
+          "views": 0
+        },
+        {
+          "date": "2026-11-24",
+          "views": 0
+        },
+        {
+          "date": "2026-11-25",
+          "views": 0
+        },
+        {
+          "date": "2026-11-26",
+          "views": 0
+        },
+        {
+          "date": "2026-11-27",
+          "views": 0
+        },
+        {
+          "date": "2026-11-28",
+          "views": 0
+        },
+        {
+          "date": "2026-11-29",
+          "views": 0
+        },
+        {
+          "date": "2026-11-30",
+          "views": 293
+        }
+      ]
+    },
+    {
+      "id": "tt-001",
+      "platform": "tiktok",
+      "type": "video",
+      "title": "Сюрприз от моей ОПГ на День матери",
+      "publishedAt": "2026-11-30",
+      "stats": {
+        "views": 147
+      },
+      "viewsHistory": [
+        {
+          "date": "2026-11-23",
+          "views": 0
+        },
+        {
+          "date": "2026-11-24",
+          "views": 0
+        },
+        {
+          "date": "2026-11-25",
+          "views": 0
+        },
+        {
+          "date": "2026-11-26",
+          "views": 0
+        },
+        {
+          "date": "2026-11-27",
+          "views": 0
+        },
+        {
+          "date": "2026-11-28",
+          "views": 0
+        },
+        {
+          "date": "2026-11-29",
+          "views": 0
+        },
+        {
+          "date": "2026-11-30",
+          "views": 147
+        }
+      ]
+    },
+    {
+      "id": "ig-004",
+      "platform": "instagram",
+      "type": "reel",
+      "title": "Образ на НГ мамы двойни",
+      "publishedAt": "2026-11-30",
+      "stats": {
+        "views": 2146
+      },
+      "viewsHistory": [
+        {
+          "date": "2026-11-23",
+          "views": 0
+        },
+        {
+          "date": "2026-11-24",
+          "views": 0
+        },
+        {
+          "date": "2026-11-25",
+          "views": 0
+        },
+        {
+          "date": "2026-11-26",
+          "views": 0
+        },
+        {
+          "date": "2026-11-27",
+          "views": 0
+        },
+        {
+          "date": "2026-11-28",
+          "views": 0
+        },
+        {
+          "date": "2026-11-29",
+          "views": 0
+        },
+        {
+          "date": "2026-11-30",
+          "views": 2146
+        }
+      ]
+    },
+    {
+      "id": "ig-003",
+      "platform": "instagram",
+      "type": "reel",
+      "title": "Сюрприз от моей ОПГ на День матери",
+      "publishedAt": "2026-11-30",
+      "stats": {
+        "views": 2568
+      },
+      "viewsHistory": [
+        {
+          "date": "2026-11-23",
+          "views": 0
+        },
+        {
+          "date": "2026-11-24",
+          "views": 0
+        },
+        {
+          "date": "2026-11-25",
+          "views": 0
+        },
+        {
+          "date": "2026-11-26",
+          "views": 0
+        },
+        {
+          "date": "2026-11-27",
+          "views": 0
+        },
+        {
+          "date": "2026-11-28",
+          "views": 0
+        },
+        {
+          "date": "2026-11-29",
+          "views": 0
+        },
+        {
+          "date": "2026-11-30",
+          "views": 2568
+        }
+      ]
+    },
     {
       "id": "ig-002",
       "platform": "instagram",
