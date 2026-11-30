@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T17:22:55+03:00",
+  "updatedAt": "2026-11-30T17:23:15+03:00",
   "platforms": [
     {
       "id": "instagram",
@@ -28,6 +28,7 @@
       "platform": "youtube",
       "type": "short",
       "title": "Short из скрина 30.11",
+      "thumbnail": "thumbs/yt-m006.jpg",
       "publishedAt": "2026-11-30",
       "stats": {
         "views": 3600
