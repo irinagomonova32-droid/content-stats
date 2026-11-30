@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T17:28:25+03:00",
+  "updatedAt": "2026-11-30T17:28:33+03:00",
   "platforms": [
     {
       "id": "instagram",
@@ -298,6 +298,7 @@
       "platform": "vk",
       "type": "clip",
       "title": "Больницы в моём детстве",
+      "thumbnail": "thumbs/vk-m006.jpg",
       "publishedAt": "2026-11-30",
       "stats": {
         "views": 252
