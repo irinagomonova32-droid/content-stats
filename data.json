@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T17:18:57+03:00",
+  "updatedAt": "2026-11-30T17:21:35+03:00",
   "platforms": [
     {
       "id": "instagram",
@@ -996,6 +996,7 @@
       "platform": "instagram",
       "type": "reel",
       "title": "Сюрприз от моей ОПГ на День матери",
+      "thumbnail": "thumbs/ig-003.jpg",
       "publishedAt": "2026-11-30",
       "stats": {
         "views": 2568
