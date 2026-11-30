@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T17:21:51+03:00",
+  "updatedAt": "2026-11-30T17:21:59+03:00",
   "platforms": [
     {
       "id": "instagram",
@@ -864,6 +864,7 @@
       "platform": "instagram",
       "type": "reel",
       "title": "Папа сдурел и купил это!",
+      "thumbnail": "thumbs/ig-006.jpg",
       "publishedAt": "2026-11-30",
       "stats": {
         "views": 3150
