@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T12:31:32+03:00",
+  "updatedAt": "2026-12-01T12:39:19+03:00",
   "platforms": [
     {
       "id": "instagram",
@@ -27,17 +27,13 @@
       "id": "yt-m006",
       "platform": "youtube",
       "type": "short",
-      "title": "Short из скрина 30.11",
+      "title": "Моя двойня сама распаковала посылку из Китая",
       "thumbnail": "thumbs/yt-m006.jpg",
       "publishedAt": "2026-11-30",
       "stats": {
         "views": 3600
       },
       "viewsHistory": [
-        {
-          "date": "2026-11-23",
-          "views": 0
-        },
         {
           "date": "2026-11-24",
           "views": 0
@@ -65,6 +61,10 @@
         {
           "date": "2026-11-30",
           "views": 3600
+        },
+        {
+          "date": "2026-12-01",
+          "views": 3600
         }
       ]
     },
@@ -79,10 +79,6 @@
         "views": 1200
       },
       "viewsHistory": [
-        {
-          "date": "2026-11-23",
-          "views": 0
-        },
         {
           "date": "2026-11-24",
           "views": 0
@@ -110,6 +106,10 @@
         {
           "date": "2026-11-30",
           "views": 1200
+        },
+        {
+          "date": "2026-12-01",
+          "views": 1200
         }
       ]
     },
@@ -117,17 +117,13 @@
       "id": "yt-m004",
       "platform": "youtube",
       "type": "short",
-      "title": "Пылесос?",
+      "title": "Мои дети боятся пылесоса",
       "thumbnail": "thumbs/yt-m004.jpg",
       "publishedAt": "2026-11-30",
       "stats": {
         "views": 11000
       },
       "viewsHistory": [
-        {
-          "date": "2026-11-23",
-          "views": 0
-        },
         {
           "date": "2026-11-24",
           "views": 0
@@ -155,6 +151,10 @@
         {
           "date": "2026-11-30",
           "views": 11000
+        },
+        {
+          "date": "2026-12-01",
+          "views": 11000
         }
       ]
     },
@@ -162,17 +162,13 @@
       "id": "yt-m003",
       "platform": "youtube",
       "type": "short",
-      "title": "Запаслись",
+      "title": "Папа сдурел и купил это!",
       "thumbnail": "thumbs/yt-m003.jpg",
       "publishedAt": "2026-11-30",
       "stats": {
-        "views": 2300
+        "views": 2400
       },
       "viewsHistory": [
-        {
-          "date": "2026-11-23",
-          "views": 0
-        },
         {
           "date": "2026-11-24",
           "views": 0
@@ -200,6 +196,10 @@
         {
           "date": "2026-11-30",
           "views": 2300
+        },
+        {
+          "date": "2026-12-01",
+          "views": 2400
         }
       ]
     },
@@ -207,17 +207,13 @@
       "id": "yt-m002",
       "platform": "youtube",
       "type": "short",
-      "title": "Надувной свет: честный тест",
+      "title": "Образ на НГ мамы двойни",
       "thumbnail": "thumbs/yt-m002.jpg",
       "publishedAt": "2026-11-30",
       "stats": {
-        "views": 1100
+        "views": 1200
       },
       "viewsHistory": [
-        {
-          "date": "2026-11-23",
-          "views": 0
-        },
         {
           "date": "2026-11-24",
           "views": 0
@@ -245,6 +241,10 @@
         {
           "date": "2026-11-30",
           "views": 1100
+        },
+        {
+          "date": "2026-12-01",
+          "views": 1200
         }
       ]
     },
@@ -256,13 +256,9 @@
       "thumbnail": "thumbs/yt-m001.jpg",
       "publishedAt": "2026-11-30",
       "stats": {
-        "views": 575
+        "views": 1400
       },
       "viewsHistory": [
-        {
-          "date": "2026-11-23",
-          "views": 0
-        },
         {
           "date": "2026-11-24",
           "views": 0
@@ -290,6 +286,10 @@
         {
           "date": "2026-11-30",
           "views": 575
+        },
+        {
+          "date": "2026-12-01",
+          "views": 1400
         }
       ]
     },
@@ -620,10 +620,6 @@
       },
       "viewsHistory": [
         {
-          "date": "2026-11-23",
-          "views": 0
-        },
-        {
           "date": "2026-11-24",
           "views": 0
         },
@@ -650,6 +646,10 @@
         {
           "date": "2026-11-30",
           "views": 503
+        },
+        {
+          "date": "2026-12-01",
+          "views": 503
         }
       ]
     },
@@ -664,10 +664,6 @@
         "views": 201
       },
       "viewsHistory": [
-        {
-          "date": "2026-11-23",
-          "views": 0
-        },
         {
           "date": "2026-11-24",
           "views": 0
@@ -695,6 +691,10 @@
         {
           "date": "2026-11-30",
           "views": 201
+        },
+        {
+          "date": "2026-12-01",
+          "views": 201
         }
       ]
     },
@@ -709,10 +709,6 @@
         "views": 192
       },
       "viewsHistory": [
-        {
-          "date": "2026-11-23",
-          "views": 0
-        },
         {
           "date": "2026-11-24",
           "views": 0
@@ -740,6 +736,10 @@
         {
           "date": "2026-11-30",
           "views": 192
+        },
+        {
+          "date": "2026-12-01",
+          "views": 192
         }
       ]
     },
@@ -751,13 +751,9 @@
       "thumbnail": "thumbs/tt-003.jpg",
       "publishedAt": "2026-11-30",
       "stats": {
-        "views": 2726
+        "views": 2739
       },
       "viewsHistory": [
-        {
-          "date": "2026-11-23",
-          "views": 0
-        },
         {
           "date": "2026-11-24",
           "views": 0
@@ -785,6 +781,10 @@
         {
           "date": "2026-11-30",
           "views": 2726
+        },
+        {
+          "date": "2026-12-01",
+          "views": 2739
         }
       ]
     },
@@ -796,13 +796,9 @@
       "thumbnail": "thumbs/tt-002.jpg",
       "publishedAt": "2026-11-30",
       "stats": {
-        "views": 293
+        "views": 295
       },
       "viewsHistory": [
-        {
-          "date": "2026-11-23",
-          "views": 0
-        },
         {
           "date": "2026-11-24",
           "views": 0
@@ -830,6 +826,10 @@
         {
           "date": "2026-11-30",
           "views": 293
+        },
+        {
+          "date": "2026-12-01",
+          "views": 295
         }
       ]
     },
@@ -841,13 +841,9 @@
       "thumbnail": "thumbs/tt-001.jpg",
       "publishedAt": "2026-11-30",
       "stats": {
-        "views": 147
+        "views": 503
       },
       "viewsHistory": [
-        {
-          "date": "2026-11-23",
-          "views": 0
-        },
         {
           "date": "2026-11-24",
           "views": 0
@@ -875,6 +871,10 @@
         {
           "date": "2026-11-30",
           "views": 147
+        },
+        {
+          "date": "2026-12-01",
+          "views": 503
         }
       ]
     },
